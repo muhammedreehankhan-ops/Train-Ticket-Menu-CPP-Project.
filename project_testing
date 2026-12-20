@@ -1,0 +1,7 @@
+You can use these parameters for testing the app:
+
+1- Show Stations
+2- Book ticket (TBS->BAK, Train ID: 245, No. of passenger: 1, name: xyz, mobile: 123456, seat: 1, card/cash, confirmation: yes)
+3- View reservations
+4- Cancel reservation (Booking id: 1)
+0-Exit
